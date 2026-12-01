@@ -1,1 +1,1 @@
-# Proyecto de la materia admnistracion de base de datos
+# Proyecto de la materia admnistracion de base de datos. Sistema dental 
